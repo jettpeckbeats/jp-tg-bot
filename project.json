@@ -1,0 +1,5462 @@
+{
+  "sheets": [
+    {
+      "id": "5BbNcWY5zqEbyyg5689p6",
+      "name": "Main",
+      "nodes": [
+        {
+          "id": "start-message",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>/yo, @{username}!</b><b>  ˗ ˏˋ ⸝⸝ ⪧ `ᗜ´ ⪦</b>゛ ˎˊ ˗\n",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "O9cOp94apbUQphvsbWyxd",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "SurXx2X88szJnPnHV0I2K",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": -560
+          }
+        },
+        {
+          "id": "O9cOp94apbUQphvsbWyxd",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_29",
+                "text": "✨     Бит     ✨",
+                "style": "primary",
+                "action": "goto",
+                "target": "qsa0jExK125yM__hBNxaD"
+              },
+              {
+                "id": "btn_31",
+                "text": "ℹ️ Инфо",
+                "action": "goto",
+                "target": "vUyquQch7nQOQLRUKtwIy",
+                "buttonType": "normal",
+                "hideAfterClick": true,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_48",
+                "text": "⭐️ Cтаф",
+                "action": "goto",
+                "target": "1La1BGi3Ly00nJarTQE0j",
+                "buttonType": "normal",
+                "hideAfterClick": true,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_165",
+                "text": "🎛 Сервисы",
+                "action": "goto",
+                "target": "yQBjWReBpHov-1uy5ir1r",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "reply",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_29"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_31",
+                    "btn_165",
+                    "btn_48"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1880,
+            "y": 160
+          }
+        },
+        {
+          "id": "lHY0XxvQj0tM3MecvHvZ2",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "старт",
+              "start",
+              "начать",
+              "привет"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "start-message",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 200,
+            "y": -640
+          }
+        },
+        {
+          "id": "nJUAvjs9gSn_nju355i3E",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780621604550-512707314-Classix_no_logo.png"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "HkSfoluJK8UViPqbdKwQe",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 300,
+            "y": -280
+          }
+        },
+        {
+          "id": "SurXx2X88szJnPnHV0I2K",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "assignments": [
+              {
+                "id": "assign_1",
+                "mode": "random",
+                "value": "1",
+                "maxValue": "5",
+                "variable": "random_cover1"
+              }
+            ],
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "NKg5K1LQEww1glBELYtom",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "set_variable",
+          "position": {
+            "x": 760,
+            "y": -420
+          }
+        },
+        {
+          "id": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780621754648-918389745-Supermarket.png"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "HkSfoluJK8UViPqbdKwQe",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 640,
+            "y": -280
+          }
+        },
+        {
+          "id": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901_copy_1780621723041_tcq7wj4sg",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780621772418-17161572-Bloodhound_1.png"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "HkSfoluJK8UViPqbdKwQe",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 980,
+            "y": -280
+          }
+        },
+        {
+          "id": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901_copy_1780621723041_tcq7wj4sg_copy_1780621725504_glq5w3xrq",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780621803446-78150011-2025.png"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "HkSfoluJK8UViPqbdKwQe",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1320,
+            "y": -260
+          }
+        },
+        {
+          "id": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901_copy_1780621723041_tcq7wj4sg_copy_1780621725504_glq5w3xrq_copy_1780621728698_hd4ps5f9q",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780621803445-865783000-2Mobb_YT.png"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "HkSfoluJK8UViPqbdKwQe",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1660,
+            "y": -260
+          }
+        },
+        {
+          "id": "NKg5K1LQEww1glBELYtom",
+          "data": {
+            "buttons": [],
+            "branches": [
+              {
+                "id": "branch_filled",
+                "label": "Да, заполнено",
+                "value": "1",
+                "target": "nJUAvjs9gSn_nju355i3E",
+                "operator": "equals"
+              },
+              {
+                "id": "else",
+                "label": "Нет",
+                "value": "2",
+                "target": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780621840058",
+                "label": "",
+                "value": "3",
+                "target": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901_copy_1780621723041_tcq7wj4sg",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780621841176",
+                "label": "",
+                "value": "4",
+                "target": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901_copy_1780621723041_tcq7wj4sg_copy_1780621725504_glq5w3xrq",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780621842433",
+                "label": "",
+                "value": "5",
+                "target": "nJUAvjs9gSn_nju355i3E_copy_1780621720477_rtregk901_copy_1780621723041_tcq7wj4sg_copy_1780621725504_glq5w3xrq_copy_1780621728698_hd4ps5f9q",
+                "operator": "equals"
+              }
+            ],
+            "markdown": false,
+            "variable": "random_cover1",
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true
+          },
+          "type": "condition",
+          "position": {
+            "x": 0,
+            "y": -320
+          }
+        },
+        {
+          "id": "HkSfoluJK8UViPqbdKwQe",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b></b><b>/stuff /info   ᕦ  (  ⪧ ︹ ⪦ )  ᕤ</b>\nТеперь ты дома <b>/yo</b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1880,
+            "y": 20
+          }
+        },
+        {
+          "id": "lbEnIXKyJu6XBRFrQIZye",
+          "data": {
+            "buttons": [],
+            "command": "/start",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "description": "Запустить",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "start-message",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 200,
+            "y": -540
+          }
+        },
+        {
+          "id": "ThElQirfL3RIiCwKA7j9q",
+          "data": {
+            "buttons": [],
+            "command": "/yo",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "description": "Запустить",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "start-message",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 200,
+            "y": -480
+          }
+        },
+        {
+          "id": "lHY0XxvQj0tM3MecvHvZ2_copy_1780646785098_2q5rww3yy",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "выйти"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "start-message",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 200,
+            "y": -720
+          }
+        },
+        {
+          "id": "x6YNfDGsmGmOnORV0HAOw",
+          "data": {
+            "buttons": [],
+            "command": "/restart",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "description": "restart",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0c3zVq3-PKQNfRysdOFV1",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": -760,
+            "y": -520
+          }
+        },
+        {
+          "id": "0c3zVq3-PKQNfRysdOFV1",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "bulkDelete": false,
+            "lastNCount": "250",
+            "showInMenu": true,
+            "messageText": "",
+            "chatIdManual": "",
+            "chatIdSource": "current_chat",
+            "ignoreErrors": true,
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "messageIdManual": "",
+            "messageIdSource": "last_n",
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "lbEnIXKyJu6XBRFrQIZye",
+            "enableStatistics": true,
+            "enableAutoTransition": true,
+            "bulkMessageIdsVariable": ""
+          },
+          "type": "delete_message",
+          "position": {
+            "x": -380,
+            "y": -580
+          }
+        },
+        {
+          "id": "uyITsfy0LmHFBo0QLXzGc",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "рестарт",
+              "релоад"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0c3zVq3-PKQNfRysdOFV1",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": -760,
+            "y": -600
+          }
+        },
+        {
+          "id": "si-bRKSCfRI8na9H4zf8Y",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "↩️ Выйти",
+              "↩️ Закрыть и выйти"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "start-message",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 200,
+            "y": -420
+          }
+        },
+        {
+          "id": "Ln0F1xH7FGFbJs67ZvkOo",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "b6KMOWkBMlKfg1J_EXLd9",
+            "enableStatistics": true
+          },
+          "type": "incoming_message_trigger",
+          "position": {
+            "x": 255.5940726413575,
+            "y": 214.9631400034968
+          }
+        },
+        {
+          "id": "b6KMOWkBMlKfg1J_EXLd9",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "bulkDelete": false,
+            "lastNCount": "",
+            "showInMenu": true,
+            "messageText": "",
+            "chatIdManual": "",
+            "chatIdSource": "current_chat",
+            "ignoreErrors": true,
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "messageIdManual": "",
+            "messageIdSource": "current_message",
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "bulkMessageIdsVariable": ""
+          },
+          "type": "delete_message",
+          "position": {
+            "x": 560,
+            "y": 160
+          }
+        },
+        {
+          "id": "yQBjWReBpHov-1uy5ir1r",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "Скоро",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1880,
+            "y": 400
+          }
+        }
+      ],
+      "createdAt": "2026-06-04T21:08:20.861Z",
+      "updatedAt": "2026-06-07T02:29:15.127Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    },
+    {
+      "id": "mmWoc40jrv2J9hBJCdxpK",
+      "name": "✨ Бит ✨",
+      "nodes": [
+        {
+          "id": "Xt3nsAGcPIuNWriDFVWQ1",
+          "data": {
+            "buttons": [],
+            "command": "/beat",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "description": "Дай бит!",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "k9j0gaar8kbdi7QWsRT_Q",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": -680,
+            "y": 1100
+          }
+        },
+        {
+          "id": "qsa0jExK125yM__hBNxaD",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "Бит",
+              "Дай бит",
+              "✨     Бит     ✨"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "k9j0gaar8kbdi7QWsRT_Q",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": -680,
+            "y": 1160
+          }
+        },
+        {
+          "id": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll",
+          "data": {
+            "buttons": [],
+            "branches": [
+              {
+                "id": "branch_filled",
+                "label": "Да, заполнено",
+                "value": "11",
+                "target": "Vurp6LpuJshfozl84IETs",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616805130",
+                "label": "",
+                "value": "12",
+                "target": "Q2m8nSbaJr4Khg4Q0xTSy",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616806485",
+                "label": "",
+                "value": "13",
+                "target": "atOVOZKhR782lGiqXBg-Z",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616809201",
+                "label": "",
+                "value": "14",
+                "target": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616811426",
+                "label": "",
+                "value": "15",
+                "target": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda_copy_1780619596631_76qitd2o6",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617422534",
+                "label": "",
+                "value": "16",
+                "target": "Jf8ws732Pwlh7cdprtrNm",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617803954",
+                "label": "",
+                "value": "17",
+                "target": "4h47H3h0J02-F96OF7Dmy",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617807108",
+                "label": "",
+                "value": "18",
+                "target": "8UIeQ7YR51DmsO5cbhL8w",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617808427",
+                "label": "",
+                "value": "19",
+                "target": "RKm5f3cisZjBPJHy4xC0L",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617809612",
+                "label": "",
+                "value": "20",
+                "target": "PvzKA6AhDgLpURalTADWn",
+                "operator": "equals"
+              }
+            ],
+            "markdown": false,
+            "variable": "random_beat1",
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true
+          },
+          "type": "condition",
+          "position": {
+            "x": 420,
+            "y": 1000
+          }
+        },
+        {
+          "id": "SzIqrNlvHqoBB8Sk5Ol2H",
+          "data": {
+            "buttons": [],
+            "branches": [
+              {
+                "id": "branch_filled",
+                "label": "Да, заполнено",
+                "value": "1",
+                "target": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll_copy_1780650032101_7sm6xfvvn",
+                "value2": "10",
+                "operator": "between"
+              },
+              {
+                "id": "else",
+                "label": "Нет",
+                "value": "11",
+                "target": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll",
+                "value2": "20",
+                "operator": "between"
+              },
+              {
+                "id": "branch_1780618208728",
+                "label": "",
+                "value": "21",
+                "target": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll_copy_1780620330014_jyt0kgxwn",
+                "value2": "30",
+                "operator": "between"
+              },
+              {
+                "id": "branch_1780618210798",
+                "label": "",
+                "value": "31",
+                "value2": "40",
+                "operator": "between"
+              }
+            ],
+            "markdown": false,
+            "variable": "random_beat1",
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true
+          },
+          "type": "condition",
+          "position": {
+            "x": -240,
+            "y": 1120
+          }
+        },
+        {
+          "id": "p5mHkUMRVLky9pX-bZW30",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "🔥 новый !",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/648"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 400
+          }
+        },
+        {
+          "id": "lCkP-CjZ6z8N9bZ27znxY",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "🔥 новый ! ",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/647"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 400
+          }
+        },
+        {
+          "id": "CpuWk7JPjpkc5IhLtIUJ6",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "🔥 новый ! ",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/645"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 400
+          }
+        },
+        {
+          "id": "8fxdHUesyq1-QAxRRPVde",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/641"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 600
+          }
+        },
+        {
+          "id": "jWb26hXyDU_Xr9NB2FHW_",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/638"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 600
+          }
+        },
+        {
+          "id": "UM6A6U3VkMdhrW5m_HnLa",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/637"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 600
+          }
+        },
+        {
+          "id": "ZjKQOz04MMfE41WVTLFZw",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/636"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 800
+          }
+        },
+        {
+          "id": "iO0bDlxNA8_-H06brNLOb",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/633"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 800
+          }
+        },
+        {
+          "id": "O8hEQ0KAV5uzSEPfnyBbL",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/632"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 800
+          }
+        },
+        {
+          "id": "hLi2Q9b78qNxEc3Bj8eBp",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/631"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1780,
+            "y": 800
+          }
+        },
+        {
+          "id": "Vurp6LpuJshfozl84IETs",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/630"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 1000
+          }
+        },
+        {
+          "id": "Q2m8nSbaJr4Khg4Q0xTSy",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/629"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 1000
+          }
+        },
+        {
+          "id": "atOVOZKhR782lGiqXBg-Z",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/628"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 1000
+          }
+        },
+        {
+          "id": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>✨ <a href=\"http://bnd.lc/jmove\"><b>Слушать на всех площадках</b></a></b><a href=\"http://bnd.lc/jmove\"><b></b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/628"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 1200
+          }
+        },
+        {
+          "id": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda_copy_1780619596631_76qitd2o6",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "w/ @tecshawty <b></b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/626"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 1200
+          }
+        },
+        {
+          "id": "Jf8ws732Pwlh7cdprtrNm",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "не продается)",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/625"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 1200
+          }
+        },
+        {
+          "id": "4h47H3h0J02-F96OF7Dmy",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/624"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 1400
+          }
+        },
+        {
+          "id": "8UIeQ7YR51DmsO5cbhL8w",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/623"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 1400
+          }
+        },
+        {
+          "id": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll_copy_1780620330014_jyt0kgxwn",
+          "data": {
+            "buttons": [],
+            "branches": [
+              {
+                "id": "branch_filled",
+                "label": "Да, заполнено",
+                "value": "21",
+                "target": "6tQ3GEIcO2gOBFZP6gsyh",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616805130",
+                "label": "",
+                "value": "22",
+                "target": "6tQ3GEIcO2gOBFZP6gsyh_copy_1780620515652_iehuiqdkk",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616806485",
+                "label": "",
+                "value": "23",
+                "target": "8aCBBrvt_DouDqB06HtlH",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616809201",
+                "label": "",
+                "value": "24",
+                "target": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616811426",
+                "label": "",
+                "value": "25",
+                "target": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617422534",
+                "label": "",
+                "value": "26",
+                "target": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780645309308_hu4oqukdl",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617803954",
+                "label": "",
+                "value": "27",
+                "target": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617807108",
+                "label": "",
+                "value": "28",
+                "target": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_copy_1780620715249_htyolslyn",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617808427",
+                "label": "",
+                "value": "29",
+                "target": "TQX2Mp_gnFsdCoyex-glF",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617809612",
+                "label": "",
+                "value": "30",
+                "target": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_copy_1780620715249_htyolslyn_copy_1780620800229_gqu2cndyr_copy_1780644010362_kgyexb0pp",
+                "operator": "equals"
+              }
+            ],
+            "markdown": false,
+            "variable": "random_beat1",
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true
+          },
+          "type": "condition",
+          "position": {
+            "x": 420,
+            "y": 1600
+          }
+        },
+        {
+          "id": "RKm5f3cisZjBPJHy4xC0L",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1D5C1D0\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/621?single"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 1400
+          }
+        },
+        {
+          "id": "PvzKA6AhDgLpURalTADWn",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/619"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1780,
+            "y": 1400
+          }
+        },
+        {
+          "id": "6tQ3GEIcO2gOBFZP6gsyh",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/618"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 1600
+          }
+        },
+        {
+          "id": "6tQ3GEIcO2gOBFZP6gsyh_copy_1780620515652_iehuiqdkk",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1D1A5B0\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/617"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 1600
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/608"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 1600
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1B3F7C4\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/607"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 1800
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1CD38CB\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(44, 44, 48); color: rgb(96, 165, 250); --tw-text-opacity: 1;\">Слушать на всех площадках</a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/603"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 760,
+            "y": 2000
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1B3F7C4\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/605"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 1800
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_copy_1780620715249_htyolslyn",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "<b>✨ </b><a href=\"https://zvonko.link/1CD38CB\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/602"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1100,
+            "y": 2000
+          }
+        },
+        {
+          "id": "k9j0gaar8kbdi7QWsRT_Q",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "assignments": [
+              {
+                "id": "assign_1780626660038",
+                "mode": "random",
+                "value": "1",
+                "maxValue": "30",
+                "variable": "random_beat1"
+              }
+            ],
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "SzIqrNlvHqoBB8Sk5Ol2H",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "set_variable",
+          "position": {
+            "x": -680,
+            "y": 1240
+          }
+        },
+        {
+          "id": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll_copy_1780620330014_jyt0kgxwn_copy_1780632466436_ma2xknpvd",
+          "data": {
+            "buttons": [],
+            "branches": [
+              {
+                "id": "branch_filled",
+                "label": "Да, заполнено",
+                "value": "31",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616805130",
+                "label": "",
+                "value": "32",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616806485",
+                "label": "",
+                "value": "33",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616809201",
+                "label": "",
+                "value": "34",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616811426",
+                "label": "",
+                "value": "35",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617422534",
+                "label": "",
+                "value": "36",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617803954",
+                "label": "",
+                "value": "37",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617807108",
+                "label": "",
+                "value": "38",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617808427",
+                "label": "",
+                "value": "39",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617809612",
+                "label": "",
+                "value": "40",
+                "operator": "equals"
+              }
+            ],
+            "markdown": false,
+            "variable": "random_beat1",
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true
+          },
+          "type": "condition",
+          "position": {
+            "x": 420,
+            "y": 2200
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_copy_1780620715249_htyolslyn_copy_1780620800229_gqu2cndyr_copy_1780644010362_kgyexb0pp",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨<a href=\"https://zvonko.link/19046B9\"><b> Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/599"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1780,
+            "y": 2000
+          }
+        },
+        {
+          "id": "TQX2Mp_gnFsdCoyex-glF",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/600"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 2000
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780645309308_hu4oqukdl",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/604"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1440,
+            "y": 1800
+          }
+        },
+        {
+          "id": "eG7YupprJFaInQbqvMAzD_copy_1780617819619_9jyy8a9ll_copy_1780650032101_7sm6xfvvn",
+          "data": {
+            "buttons": [],
+            "branches": [
+              {
+                "id": "branch_filled",
+                "label": "Да, заполнено",
+                "value": "1",
+                "target": "p5mHkUMRVLky9pX-bZW30",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616805130",
+                "label": "",
+                "value": "2",
+                "target": "lCkP-CjZ6z8N9bZ27znxY",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616806485",
+                "label": "",
+                "value": "3",
+                "target": "CpuWk7JPjpkc5IhLtIUJ6",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616809201",
+                "label": "",
+                "value": "4",
+                "target": "8fxdHUesyq1-QAxRRPVde",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780616811426",
+                "label": "",
+                "value": "5",
+                "target": "jWb26hXyDU_Xr9NB2FHW_",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617422534",
+                "label": "",
+                "value": "6",
+                "target": "UM6A6U3VkMdhrW5m_HnLa",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617803954",
+                "label": "",
+                "value": "7",
+                "target": "ZjKQOz04MMfE41WVTLFZw",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617807108",
+                "label": "",
+                "value": "8",
+                "target": "iO0bDlxNA8_-H06brNLOb",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617808427",
+                "label": "",
+                "value": "9",
+                "target": "O8hEQ0KAV5uzSEPfnyBbL",
+                "operator": "equals"
+              },
+              {
+                "id": "branch_1780617809612",
+                "label": "",
+                "value": "10",
+                "target": "hLi2Q9b78qNxEc3Bj8eBp",
+                "operator": "equals"
+              }
+            ],
+            "markdown": false,
+            "variable": "random_beat1",
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true
+          },
+          "type": "condition",
+          "position": {
+            "x": 420,
+            "y": 400
+          }
+        }
+      ],
+      "createdAt": "2026-06-04T21:17:29.199Z",
+      "updatedAt": "2026-06-07T02:29:17.110Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    },
+    {
+      "id": "hgZ1QM8UzQk6fhVo-w8kc",
+      "name": "ℹ️ Инфо",
+      "nodes": [
+        {
+          "id": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>🤖 Peck Bot 0.13 unstable</b>\n\nPowered by @jettpeck for fun\n\n/yo /beat /info /stuff\n<b></b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780625912548-784307600-gemz_3_vkvid.png"
+            ],
+            "isPrivateOnly": false,
+            "keyboardNodeId": "r0LXubSLv3BfWGkrJCUuH",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true,
+            "enableAutoTransition": false
+          },
+          "type": "message",
+          "position": {
+            "x": 700,
+            "y": 120
+          }
+        },
+        {
+          "id": "vUyquQch7nQOQLRUKtwIy",
+          "data": {
+            "buttons": [],
+            "command": "/links",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw_copy_1780628041078_vl1owzocr",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 1180,
+            "y": 340
+          }
+        },
+        {
+          "id": "85C8Y5WTzSxAp8cWb9tyC",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "links",
+              "линк",
+              "contacts",
+              "контакты",
+              "ссылки",
+              "линкс"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw_copy_1780628041078_vl1owzocr",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 1180,
+            "y": 400
+          }
+        },
+        {
+          "id": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw_copy_1780628041078_vl1owzocr",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "🫂 А это мои <b>/links</b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "/uploads/15/2026-06-05/1780621803446-78150011-2025.png"
+            ],
+            "isPrivateOnly": false,
+            "keyboardNodeId": "x7_rgt_ZSmGJEerMdH8-g",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true,
+            "enableAutoTransition": false
+          },
+          "type": "message",
+          "position": {
+            "x": 1480,
+            "y": 140
+          }
+        },
+        {
+          "id": "x7_rgt_ZSmGJEerMdH8-g",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_35",
+                "url": "t.me/jettpeck",
+                "text": "TG Канал",
+                "action": "url",
+                "target": ""
+              },
+              {
+                "id": "btn_36",
+                "url": "t.me/datboipeck",
+                "text": "TG DM",
+                "style": "primary",
+                "action": "url",
+                "target": ""
+              },
+              {
+                "id": "btn_37",
+                "url": "vk.com/jettpeck",
+                "text": "VK",
+                "style": "primary",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_38",
+                "url": "instagr.am/jettpekk",
+                "text": "IG",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_39",
+                "url": "youtube.com/@jettpeck",
+                "text": "YT",
+                "style": "danger",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_35",
+                    "btn_36"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_37",
+                    "btn_38",
+                    "btn_39"
+                  ]
+                }
+              ],
+              "columns": 3,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "shuffleButtons": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1480,
+            "y": 440
+          }
+        },
+        {
+          "id": "r0LXubSLv3BfWGkrJCUuH",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_41",
+                "text": "⚙️ Что нового?",
+                "action": "goto",
+                "target": "start-command-trigger",
+                "hideAfterClick": true
+              },
+              {
+                "id": "btn_66",
+                "text": "↩️ Выход",
+                "action": "goto",
+                "target": "start-message",
+                "buttonType": "normal",
+                "hideAfterClick": true,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_67",
+                "text": "🫂 Ссылки",
+                "action": "goto",
+                "target": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw_copy_1780628041078_vl1owzocr",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_68",
+                "text": "✨     Бит     ✨",
+                "style": "primary",
+                "action": "goto",
+                "target": "qsa0jExK125yM__hBNxaD",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_96",
+                "text": "💰 Прайс",
+                "action": "goto",
+                "target": "V2bkSslM86q_sxnFDRUtv",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "reply",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_68"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_41",
+                    "btn_96",
+                    "btn_67"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_66"
+                  ]
+                }
+              ],
+              "columns": 3,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 700,
+            "y": 540
+          }
+        },
+        {
+          "id": "lj3tzA6I83z03DKgYPc73_copy_1780651717690_nbvnsg46p",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "инфо",
+              "info"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 400,
+            "y": 400
+          }
+        },
+        {
+          "id": "2ytet9-ecSlBTw9XztDeE",
+          "data": {
+            "buttons": [],
+            "command": "/info",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "description": "info",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 400,
+            "y": 340
+          }
+        },
+        {
+          "id": "Qh6CdUGNrQPMStBaH2FZd",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "ℹ️ Инфо"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 400,
+            "y": 480
+          }
+        },
+        {
+          "id": "NcugK207C4_fI4uQmT6DW",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "🫂 Ссылки"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0DCGaEt9_v0qOP0V793aS_copy_1780625602079_alzjr4rgw_copy_1780628041078_vl1owzocr",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 1180,
+            "y": 500
+          }
+        },
+        {
+          "id": "8ucgiMdfVCHWkWrDEb-To",
+          "data": {
+            "buttons": [],
+            "command": "/price",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "V2bkSslM86q_sxnFDRUtv",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 1200,
+            "y": 900
+          }
+        },
+        {
+          "id": "R_gU_wFEnAXUeWV7mfm2K",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "цены",
+              "прайс"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "V2bkSslM86q_sxnFDRUtv",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 1200,
+            "y": 960
+          }
+        },
+        {
+          "id": "PHW2rEv5inzzeuxuJUoZy",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "💰 Прайс"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "V2bkSslM86q_sxnFDRUtv",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 1200,
+            "y": 1040
+          }
+        },
+        {
+          "id": "V2bkSslM86q_sxnFDRUtv",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "       ˗ˋ ˏ   ⸝   ⎚ `◡´ ⎚  ゛ˎ ˊ˗\n💰 Актуальные цены на биты :\n\nWAV LEASING — <b>2 000 <b>₽</b></b><b></b>\nTRACK OUT LEASING  — <b>4 000 <b>₽</b></b><b></b>\nEXCLUSIVE RIGHT  — <b>Договорная</b>\nCUSTOM BEAT  — <b>от 6 000 <b>₽</b></b><b></b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "WxpRFT6crK21tKKsUlUWP",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1480,
+            "y": 900
+          }
+        },
+        {
+          "id": "WxpRFT6crK21tKKsUlUWP",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_97",
+                "url": "t.me/datboipeck",
+                "text": "❔ Задать вопрос",
+                "action": "url",
+                "target": "",
+                "hideAfterClick": false
+              },
+              {
+                "id": "btn_99",
+                "text": "💸 Подробнее",
+                "action": "goto",
+                "target": "3t-lp3ixwOBJabJfazyJg",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_97",
+                    "btn_99"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1480,
+            "y": 1160
+          }
+        },
+        {
+          "id": "3t-lp3ixwOBJabJfazyJg",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "💸 Здесь будет более подробно расписано о видах лицензии, <b>/pricelist</b> короче",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1480,
+            "y": 1340
+          }
+        }
+      ],
+      "createdAt": "2026-06-04T21:28:35.123Z",
+      "updatedAt": "2026-06-07T22:38:25.493Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    },
+    {
+      "id": "aD3dWijVphXbdSlmrNOa9",
+      "name": "⚙️ Что нового?",
+      "nodes": [
+        {
+          "id": "V0TCO0sNdIve2CJs5Kpik",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "⚙️ Что нового?",
+              "Что нового?"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "eo6dPssp1A73KDErRgYma",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": -820,
+            "y": 440
+          }
+        },
+        {
+          "id": "ZCWOBdKe9uvIq5DXtHVrS",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_83",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "jP5vgszWHjWp2IoV6E0yK",
+                "hideAfterClick": true
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_83",
+                    "btn_84"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 660,
+            "y": 640
+          }
+        },
+        {
+          "id": "EhgG52VsFO6qAueLDN60N",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>⚙️ 0.05 unstable от 04.06.26</b>\n\n+ <b>Инфо /info</b> - новый раздел и кнопка\n+ <b>Контакты /links</b> переехали в раздел <b>Инфо /info</b>\n+ <b>Бит /beat</b> теперь присылает 1 из 30 битов (вместо 20)\n+ Улучшена стабильность выдачи <b>/beat</b>\n\n📡 Новая команда: /info",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "ZCWOBdKe9uvIq5DXtHVrS",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 660,
+            "y": 260
+          }
+        },
+        {
+          "id": "4zxeK39kbk9kfLxuIEqOL",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_86",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "7TKExHUpK80AJxQKxIQEx",
+                "hideAfterClick": true
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_85",
+                    "btn_86"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1000,
+            "y": 640
+          }
+        },
+        {
+          "id": "Ne_A-pYMBtcdlIJYEPLe0",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_87",
+                "text": "↩️ Закрыть и выйти",
+                "action": "goto",
+                "target": "udJmZDhoswQA6lu2z9NAB",
+                "hideAfterClick": true
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1340,
+            "y": 640
+          }
+        },
+        {
+          "id": "wBUF04N8wRJdouNP2qQ09",
+          "data": {
+            "buttons": [],
+            "command": "/upd",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "eo6dPssp1A73KDErRgYma",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": -820,
+            "y": 300
+          }
+        },
+        {
+          "id": "jP5vgszWHjWp2IoV6E0yK",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>⚙️ 0.03 unstable от 03.06.26</b>\n\n+ Переехал на @jettpeckbot\n+ Updates /upd - новый раздел и кнопка\n+ Контакты /links теперь в виде цветных кнопок\n+ Вызов меню /start, /yo теперь также присылает одну из пяти картинок, в др. разделах по одной фиксированной\n+ Кол-во битов в выдаче увеличено с 20 до 30\n\n📡 Новая команда: /upd\n\n\n",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "4zxeK39kbk9kfLxuIEqOL",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1000,
+            "y": 140
+          }
+        },
+        {
+          "id": "7TKExHUpK80AJxQKxIQEx",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>⚙️ 0.01 unstable от 02.06.26</b>\n\n+ Добавлено меню с визуальными кнопками\n<b>+ Бит /beat</b> - бот присылает 1 из 20 последних битов\n<b>+ Контакты /links</b> - бот присылает ссылки на другие ресурсы\n+ Бот удаляет сообщения пользователя в чате\n\n📡 Новые команды: /yo /beat /links /restart",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "Ne_A-pYMBtcdlIJYEPLe0",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1340,
+            "y": 260
+          }
+        },
+        {
+          "id": "BoAuHLKVPAxWZTtFe1J59",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>⚙️ 0.07 unstable от 05.06.26</b>\n\n+ Раздел <b></b><b>Что нового? /upd</b> разделен на страницы и переоформлен\n+ Визуальное меню переоформлено\n+ Добавлены страницы <b></b><b>Прайс /price</b>, <b></b><b>Эмоджи /emoji</b> и новый раздел <b>Больше /more</b>\n\n📡 Новые команды: /more /price /emoji",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "vKAr0hgy2MTh61-RK7r4P",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 320,
+            "y": 240
+          }
+        },
+        {
+          "id": "vKAr0hgy2MTh61-RK7r4P",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_90",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "EhgG52VsFO6qAueLDN60N",
+                "hideAfterClick": true
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_89",
+                    "btn_90"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 320,
+            "y": 640
+          }
+        },
+        {
+          "id": "ero-5QQ5M04gIto9DUmXi",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "update",
+              "upd"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "eo6dPssp1A73KDErRgYma",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": -820,
+            "y": 360
+          }
+        },
+        {
+          "id": "UwCY3P8w-u0Q-40WujnCf",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>⚙️ 0.10 unstable от 06.06.26</b>\n\n+ Обновлен раздел <b></b><b>Больше /more </b>\n+ Новая страница <b></b><b>Бит паки /packs</b> с ссылками на бит паки 14-26 годов\n+ Новая страница <b></b><b>Каталог /beats</b>\nс последними битами, разбитая на страницы по 5 штук\n\n📡 Новые команды: /packs /beats",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "Y-bTDZaMaPZjPxvgXO7ZY",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": -20,
+            "y": 240
+          }
+        },
+        {
+          "id": "Y-bTDZaMaPZjPxvgXO7ZY",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_161",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "BoAuHLKVPAxWZTtFe1J59",
+                "hideAfterClick": true
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_160",
+                    "btn_161"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": -20,
+            "y": 640
+          }
+        },
+        {
+          "id": "udJmZDhoswQA6lu2z9NAB",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "bulkDelete": false,
+            "lastNCount": "5",
+            "showInMenu": true,
+            "messageText": "",
+            "chatIdManual": "",
+            "chatIdSource": "current_chat",
+            "ignoreErrors": true,
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "messageIdManual": "",
+            "messageIdSource": "last_n",
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "Qtt_-m7R1YVkWiWLhS6rw",
+            "enableStatistics": true,
+            "enableAutoTransition": true,
+            "bulkMessageIdsVariable": ""
+          },
+          "type": "delete_message",
+          "position": {
+            "x": 1340,
+            "y": 840
+          }
+        },
+        {
+          "id": "eo6dPssp1A73KDErRgYma",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>⚙️ 0.13 unstable от 07.06.26</b>\n\n+ Улучшена и упрощена навигация на страницах с несколькими записями <b>/beats /upd /packs\n</b>+ Раздел <b><s>Больше /more</s></b> переименован в <b>Стаф /stuff\n</b>+ В <b>Каталог /beats</b> добавлено 20 битов\n\n📡 Новые команды: <s>/more</s> /stuff \n<b></b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "qVEclJbqsQpxT2yAupWaA",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": -360,
+            "y": 240
+          }
+        },
+        {
+          "id": "qVEclJbqsQpxT2yAupWaA",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_166",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "UwCY3P8w-u0Q-40WujnCf",
+                "hideAfterClick": true
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": -360,
+            "y": 640
+          }
+        }
+      ],
+      "createdAt": "2026-06-05T17:06:46.589Z",
+      "updatedAt": "2026-06-07T22:44:29.422Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    },
+    {
+      "id": "HM2TCrfiiPucZ-DhQEWwY",
+      "name": "Стаф",
+      "nodes": [
+        {
+          "id": "LEkyJH8BeuAOnY2A7mfnM",
+          "data": {
+            "buttons": [],
+            "command": "/stuff",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "stuff",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0H3PZNfUBKQPtr80LabQA",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 540,
+            "y": 120
+          }
+        },
+        {
+          "id": "1La1BGi3Ly00nJarTQE0j",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "⭐️ Cтаф",
+              "Стаф",
+              "Stuff"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "0H3PZNfUBKQPtr80LabQA",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 540,
+            "y": 180
+          }
+        },
+        {
+          "id": "44AGGbI3kPiirFA3qTL5q",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_91",
+                "text": "✨     Бит     ✨",
+                "style": "primary",
+                "action": "goto",
+                "target": "qsa0jExK125yM__hBNxaD"
+              },
+              {
+                "id": "btn_92",
+                "text": "🎧 Каталог",
+                "style": "success",
+                "action": "goto",
+                "target": "qsa0jExK125yM__hBNxaD_dup_1780690666885_pdnrdnvu2",
+                "hideAfterClick": false
+              },
+              {
+                "id": "btn_93",
+                "text": "😎 Эмодзи",
+                "action": "goto",
+                "target": "YBdHYU1-DZ7gOujzjJiNP",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_94",
+                "text": "🥁 Драм кит",
+                "action": "goto",
+                "target": "-wfKOegEFpGO_noWKAZa1",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_95",
+                "text": "↩️ Выйти",
+                "action": "goto",
+                "target": "start-message",
+                "buttonType": "normal",
+                "hideAfterClick": true,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_158",
+                "text": "📦 Бит паки",
+                "action": "goto",
+                "target": "DbCLRbwHDCgnQzGVP2xs7",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "reply",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_91"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_158",
+                    "btn_92"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_94",
+                    "btn_93"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_95"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 540,
+            "y": 400
+          }
+        },
+        {
+          "id": "-wfKOegEFpGO_noWKAZa1",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "ᕦ  (  ⪧ ︹ ⪦ )  ᕤ\nПока что это не для твоих ушей\n\n",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 540,
+            "y": 800
+          }
+        },
+        {
+          "id": "YBdHYU1-DZ7gOujzjJiNP",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "🌟 t.me/addemoji/jettpeck",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "koBpMM8_ZquB269afjefr",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 60,
+            "y": 260
+          }
+        },
+        {
+          "id": "koBpMM8_ZquB269afjefr",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "⭐️ t.me/addemoji/jettpecktitles",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "FRiG_xHwScFtJwWtnKbnt",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 60,
+            "y": 380
+          }
+        },
+        {
+          "id": "FRiG_xHwScFtJwWtnKbnt",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "⭐️ t.me/addemoji/jettpecktitles2",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 60,
+            "y": 500
+          }
+        },
+        {
+          "id": "WApfC_nsPJPoWh8Akogic",
+          "data": {
+            "buttons": [],
+            "command": "/emoji",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "YBdHYU1-DZ7gOujzjJiNP",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 60,
+            "y": 100
+          }
+        },
+        {
+          "id": "MDyI3gQYDpwEnht-82FEP",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "привет",
+              "эмоджи",
+              "эмодзи",
+              "emoji"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "YBdHYU1-DZ7gOujzjJiNP",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 60,
+            "y": 160
+          }
+        },
+        {
+          "id": "98Px96RIyMF6T7teXAZqf",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "ᕦ  (  ⪧ ︹ ⪦ )  ᕤ  2020-2025\n📦 Последние бит паки\n",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "NnYDajsHI8wFKYF-8ijwj",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1040,
+            "y": 260
+          }
+        },
+        {
+          "id": "NnYDajsHI8wFKYF-8ijwj",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_100",
+                "url": "https://t.me/jettpeckbeats/609",
+                "text": "Gemz 3",
+                "action": "url",
+                "target": "",
+                "hideAfterClick": true
+              },
+              {
+                "id": "btn_101",
+                "url": "https://t.me/jettpeckbeats/530",
+                "text": "Gemz 1&2",
+                "action": "url",
+                "target": ""
+              },
+              {
+                "id": "btn_102",
+                "url": "https://t.me/jettpeckbeats/580",
+                "text": "Twinz",
+                "style": "primary",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_103",
+                "url": "https://t.me/jettpeckbeats/449",
+                "text": "Stamina",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_104",
+                "url": "https://t.me/jettpeckbeats/437",
+                "text": "Intergalactic Homeboy",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_105",
+                "url": "https://t.me/jettpeckbeats/554",
+                "text": "Stamina 2",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_106",
+                "url": "https://t.me/jettpeckbeats/377",
+                "text": "Ape Season",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_107",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "Cm37FkagUMND2QvmJFVWe",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_102"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_101",
+                    "btn_100"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_103",
+                    "btn_105"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_104",
+                    "btn_106"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_162",
+                    "btn_107"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1040,
+            "y": 380
+          }
+        },
+        {
+          "id": "u44Xnru3UgX_kdKad_7jL",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "📦 Бит паки",
+              "Бит паки"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "98Px96RIyMF6T7teXAZqf",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 1040,
+            "y": 180
+          }
+        },
+        {
+          "id": "Cm37FkagUMND2QvmJFVWe",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "ᕦ  (  ⪧ ︹ ⪦ )  ᕤ  2017-2020\n📦 Более ранние бит паки\n",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "liFsWsm1dh0RRoTuP3D6Q",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1380,
+            "y": 260
+          }
+        },
+        {
+          "id": "liFsWsm1dh0RRoTuP3D6Q",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_108",
+                "url": "https://vk.com/music/playlist/-149737697_7_d6bc301ec3feb8988a",
+                "text": "Alien Glue",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "hideAfterClick": true
+              },
+              {
+                "id": "btn_109",
+                "url": "https://vk.com/music/playlist/-149737697_2_c082999e7a1d092f2b",
+                "text": "Trap Bakery",
+                "action": "url",
+                "target": ""
+              },
+              {
+                "id": "btn_110",
+                "url": "https://vk.com/music/playlist/-149737697_5_ffe92553f2218b3049",
+                "text": "Trap Bakery 2",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_111",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "InA9XmioSHjPp-C0YrExj",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_112",
+                "url": "https://vk.com/music/playlist/-149737697_15_69c7f821c2a39dcca8",
+                "text": "stone snake pt. 2",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_113",
+                "url": "https://vk.com/music/playlist/-149737697_16_4d99b798de6b3a5c9f",
+                "text": "stone snake pt. 1",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_114",
+                "url": "https://vk.com/music/playlist/-149737697_14_e01720ce7539efc611",
+                "text": "doomyard19",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_110",
+                    "btn_109"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_108",
+                    "btn_114"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_113",
+                    "btn_112"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_111"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "shuffleButtons": false,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1380,
+            "y": 400
+          }
+        },
+        {
+          "id": "InA9XmioSHjPp-C0YrExj",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "ᕦ  (  ⪧ ︹ ⪦ )  ᕤ  2014-2017\n📦 Древние бит паки\n",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "ti14K30XuXu3BJiHToKGK",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1720,
+            "y": 260
+          }
+        },
+        {
+          "id": "ti14K30XuXu3BJiHToKGK",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_115",
+                "url": "https://vk.com/music/album/-2000469948_22469948_799fd768194ae1c2b2",
+                "text": "LO-FI NIGHT",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "hideAfterClick": false
+              },
+              {
+                "id": "btn_116",
+                "url": "https://vk.com/music/album/-2000447075_22447075_42ba5511e986c548c9",
+                "text": "P&K",
+                "action": "url",
+                "target": ""
+              },
+              {
+                "id": "btn_117",
+                "url": "https://vk.com/music/album/-2000454935_22454935_a1b7fd55f8bbfa3804",
+                "text": "CABRIOLET",
+                "style": "success",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_118",
+                "text": "↩️ Закрыть и выйти",
+                "action": "goto",
+                "target": "pQhTsXpkhpxTdVs-ZsycQ",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_120",
+                "url": "https://vk.com/music/playlist/-82498110_76082680_4414bcaac7122b35fd",
+                "text": "NATIVE STREET",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_121",
+                "url": "https://vk.com/music/playlist/-82498110_68542935_e60b4e730c59420cc4",
+                "text": "SNOWFLAKE",
+                "style": "primary",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_122",
+                "url": "https://vk.com/music/playlist/-82498110_62300616_bc16b6d757929f9180",
+                "text": "ILLEGAL",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_123",
+                "url": "https://vk.com/music/playlist/-82498110_65036935_fe5272b4fce2a5886b",
+                "text": "TRAFFIC",
+                "style": "primary",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              },
+              {
+                "id": "btn_124",
+                "url": "https://vk.com/music/playlist/-82498110_60566361_549a570cf672e18665",
+                "text": "ACAB",
+                "action": "url",
+                "target": "",
+                "buttonType": "normal",
+                "hideAfterClick": false,
+                "skipDataCollection": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_115",
+                    "btn_117"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_116",
+                    "btn_120"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_121",
+                    "btn_123"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_122",
+                    "btn_124"
+                  ]
+                },
+                {
+                  "buttonIds": [
+                    "btn_164",
+                    "btn_118"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1720,
+            "y": 380
+          }
+        },
+        {
+          "id": "DbCLRbwHDCgnQzGVP2xs7",
+          "data": {
+            "buttons": [],
+            "command": "/packs",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "98Px96RIyMF6T7teXAZqf",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 1040,
+            "y": 120
+          }
+        },
+        {
+          "id": "0H3PZNfUBKQPtr80LabQA",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "˗ˋ ˏ     ⸝   ⎚ `◡´ ⎚  ゛ ˎ ˊ˗\n⭐️ Ты в <b>/stuff</b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "44AGGbI3kPiirFA3qTL5q",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 540,
+            "y": 260
+          }
+        },
+        {
+          "id": "pQhTsXpkhpxTdVs-ZsycQ",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "bulkDelete": false,
+            "lastNCount": "3",
+            "showInMenu": true,
+            "messageText": "",
+            "chatIdManual": "",
+            "chatIdSource": "current_chat",
+            "ignoreErrors": true,
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "messageIdManual": "",
+            "messageIdSource": "last_n",
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "bulkMessageIdsVariable": ""
+          },
+          "type": "delete_message",
+          "position": {
+            "x": 1720,
+            "y": 860
+          }
+        }
+      ],
+      "createdAt": "2026-06-05T17:39:03.266Z",
+      "updatedAt": "2026-06-06T17:51:13.202Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    },
+    {
+      "id": "j5uLYFP8ymBm1EDoi4f7u",
+      "name": "Каталог",
+      "nodes": [
+        {
+          "id": "Xt3nsAGcPIuNWriDFVWQ1_dup_1780690666885_8isko9pnv",
+          "data": {
+            "buttons": [],
+            "command": "/beats",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "p5mHkUMRVLky9pX-bZW30_dup_1780690666885_0fqbpcvz2",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": 460,
+            "y": 460
+          }
+        },
+        {
+          "id": "qsa0jExK125yM__hBNxaD_dup_1780690666885_pdnrdnvu2",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "textSynonyms": [
+              "Биты",
+              "Каталог",
+              "🎧 Каталог"
+            ],
+            "isPrivateOnly": false,
+            "textMatchType": "exact",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "p5mHkUMRVLky9pX-bZW30_dup_1780690666885_0fqbpcvz2",
+            "enableStatistics": true
+          },
+          "type": "text_trigger",
+          "position": {
+            "x": 460,
+            "y": 520
+          }
+        },
+        {
+          "id": "p5mHkUMRVLky9pX-bZW30_dup_1780690666885_0fqbpcvz2",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/648"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "lCkP-CjZ6z8N9bZ27znxY_dup_1780690666885_skg3ha6b4",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 900,
+            "y": 620
+          }
+        },
+        {
+          "id": "lCkP-CjZ6z8N9bZ27znxY_dup_1780690666885_skg3ha6b4",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/647"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "CpuWk7JPjpkc5IhLtIUJ6_dup_1780690666885_x8q0o22ct",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1260,
+            "y": 620
+          }
+        },
+        {
+          "id": "CpuWk7JPjpkc5IhLtIUJ6_dup_1780690666885_x8q0o22ct",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/645"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "8fxdHUesyq1-QAxRRPVde_dup_1780690666885_hfjgdf3o7",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1620,
+            "y": 620
+          }
+        },
+        {
+          "id": "8fxdHUesyq1-QAxRRPVde_dup_1780690666885_hfjgdf3o7",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/641"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "jWb26hXyDU_Xr9NB2FHW__dup_1780690666885_bwf62pegl",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2000,
+            "y": 620
+          }
+        },
+        {
+          "id": "jWb26hXyDU_Xr9NB2FHW__dup_1780690666885_bwf62pegl",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/638"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "poiz5uugUiB1ZzsRefnty",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2380,
+            "y": 620
+          }
+        },
+        {
+          "id": "UM6A6U3VkMdhrW5m_HnLa_dup_1780690666885_vk0d55tgt",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/637"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "ZjKQOz04MMfE41WVTLFZw_dup_1780690666885_ekpo5z7db",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1260,
+            "y": 840
+          }
+        },
+        {
+          "id": "ZjKQOz04MMfE41WVTLFZw_dup_1780690666885_ekpo5z7db",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/636"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "iO0bDlxNA8_-H06brNLOb_dup_1780690666885_934heu1fl",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1620,
+            "y": 840
+          }
+        },
+        {
+          "id": "iO0bDlxNA8_-H06brNLOb_dup_1780690666885_934heu1fl",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/633"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "O8hEQ0KAV5uzSEPfnyBbL_dup_1780690666885_zr5ic7vk8",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2000,
+            "y": 840
+          }
+        },
+        {
+          "id": "O8hEQ0KAV5uzSEPfnyBbL_dup_1780690666885_zr5ic7vk8",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/632"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "hLi2Q9b78qNxEc3Bj8eBp_dup_1780690666885_ri5cxlpcd",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2380,
+            "y": 840
+          }
+        },
+        {
+          "id": "hLi2Q9b78qNxEc3Bj8eBp_dup_1780690666885_ri5cxlpcd",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/631"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "ENHnF3jl8mQzR8W7AEKAh",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2740,
+            "y": 840
+          }
+        },
+        {
+          "id": "Vurp6LpuJshfozl84IETs_dup_1780690666885_gvgr3z3ho",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/630"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "Q2m8nSbaJr4Khg4Q0xTSy_dup_1780690666885_b7cw2dpnk",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1700,
+            "y": 1060
+          }
+        },
+        {
+          "id": "Q2m8nSbaJr4Khg4Q0xTSy_dup_1780690666885_b7cw2dpnk",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/629"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "atOVOZKhR782lGiqXBg-Z_dup_1780690666885_4n06noiae",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2060,
+            "y": 1060
+          }
+        },
+        {
+          "id": "atOVOZKhR782lGiqXBg-Z_dup_1780690666885_4n06noiae",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>✨ <a href=\"http://bnd.lc/jmove\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(44, 44, 48); color: rgb(96, 165, 250); --tw-text-opacity: 1;\">Слушать на площадках</a></b><a href=\"http://bnd.lc/jmove\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(44, 44, 48); color: rgb(96, 165, 250); --tw-text-opacity: 1;\"></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/628"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda_dup_1780690666885_p5oe8a4xg",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2420,
+            "y": 1060
+          }
+        },
+        {
+          "id": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda_dup_1780690666885_p5oe8a4xg",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/626"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda_copy_1780619596631_76qitd2o6_dup_1780690666885_b9tx5zj4v",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2780,
+            "y": 1060
+          }
+        },
+        {
+          "id": "atOVOZKhR782lGiqXBg-Z_copy_1780619540754_oq7xrueda_copy_1780619596631_76qitd2o6_dup_1780690666885_b9tx5zj4v",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/624"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "o_A_m40-O5Sz920I9ZXUF",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 3140,
+            "y": 1060
+          }
+        },
+        {
+          "id": "Jf8ws732Pwlh7cdprtrNm_dup_1780690666885_bg04f62qi",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/623"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "4h47H3h0J02-F96OF7Dmy_dup_1780690666885_949xara5g",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2120,
+            "y": 1260
+          }
+        },
+        {
+          "id": "4h47H3h0J02-F96OF7Dmy_dup_1780690666885_949xara5g",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>✨ <a href=\"https://zvonko.link/1D5C1D0\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(44, 44, 48); color: rgb(96, 165, 250); --tw-text-opacity: 1;\">Слушать на площадках</a></b><a href=\"https://zvonko.link/1D5C1D0\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(44, 44, 48); color: rgb(96, 165, 250); --tw-text-opacity: 1;\"></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/621?single"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "8UIeQ7YR51DmsO5cbhL8w_dup_1780690666885_qkwn2qs0l",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2480,
+            "y": 1260
+          }
+        },
+        {
+          "id": "8UIeQ7YR51DmsO5cbhL8w_dup_1780690666885_qkwn2qs0l",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/619"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "RKm5f3cisZjBPJHy4xC0L_dup_1780690666885_fg8fg0747",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2840,
+            "y": 1260
+          }
+        },
+        {
+          "id": "RKm5f3cisZjBPJHy4xC0L_dup_1780690666885_fg8fg0747",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/618"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "PvzKA6AhDgLpURalTADWn_dup_1780690666885_3epjxxm9i",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 3200,
+            "y": 1260
+          }
+        },
+        {
+          "id": "PvzKA6AhDgLpURalTADWn_dup_1780690666885_3epjxxm9i",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1D1A5B0\"><b>Слушать на площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/617"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "autoTransitionTo": "qAci1djkAIVJnjm_nXxzM",
+            "enableStatistics": true,
+            "enableAutoTransition": true
+          },
+          "type": "message",
+          "position": {
+            "x": 3560,
+            "y": 1260
+          }
+        },
+        {
+          "id": "6tQ3GEIcO2gOBFZP6gsyh_dup_1780690666885_2lu1fwws2",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/618"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 810,
+            "y": 1650
+          }
+        },
+        {
+          "id": "6tQ3GEIcO2gOBFZP6gsyh_copy_1780620515652_iehuiqdkk_dup_1780690666885_9qbbbmp9l",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1D1A5B0\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/617"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1150,
+            "y": 1650
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_dup_1780690666885_wcv0vl9df",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/608"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1480,
+            "y": 1720
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_dup_1780690666885_bwp67h5vo",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1B3F7C4\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/607"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 810,
+            "y": 1850
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_dup_1780690666885_4ntamy984",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1CD38CB\" style=\"--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; border-color: rgb(44, 44, 48); color: rgb(96, 165, 250); --tw-text-opacity: 1;\">Слушать на всех площадках</a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/603"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 810,
+            "y": 2050
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_dup_1780690666885_wiwbrfxre",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨ <a href=\"https://zvonko.link/1B3F7C4\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/605"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1150,
+            "y": 1850
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_copy_1780620715249_htyolslyn_dup_1780690666885_5edllp4n1",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "<b>✨ </b><a href=\"https://zvonko.link/1CD38CB\"><b>Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/602"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1150,
+            "y": 2050
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780620690318_5mh1tpbx7_copy_1780620699796_fdxjvl4a4_copy_1780620715249_htyolslyn_copy_1780620800229_gqu2cndyr_copy_1780644010362_kgyexb0pp_dup_1780690666885_s6v6qrpyi",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "✨<a href=\"https://zvonko.link/19046B9\"><b> Слушать на всех площадках</b></a>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/599"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1830,
+            "y": 2050
+          }
+        },
+        {
+          "id": "TQX2Mp_gnFsdCoyex-glF_dup_1780690666885_9t3mpj89a",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/600"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1490,
+            "y": 2050
+          }
+        },
+        {
+          "id": "8aCBBrvt_DouDqB06HtlH_copy_1780620640312_9td5d2r4w_copy_1780620670840_wd5iu76sv_copy_1780645309308_hu4oqukdl_dup_1780690666885_0l3v59lej",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "attachedMedia": [
+              "https://t.me/jettpeckbeats/604"
+            ],
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1490,
+            "y": 1850
+          }
+        },
+        {
+          "id": "poiz5uugUiB1ZzsRefnty",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b></b><b><b>[ 1 - 5 / 3 0 ]</b></b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "6JxSruxL7edcRDXMIWoV6",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true,
+            "enableAutoTransition": false
+          },
+          "type": "message",
+          "position": {
+            "x": 460,
+            "y": 620
+          }
+        },
+        {
+          "id": "ENHnF3jl8mQzR8W7AEKAh",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>[ 5 - 1 0 / 3 0 ] </b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "Ka9VdbQfCSB7V_v5CCfV6",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true,
+            "enableAutoTransition": false
+          },
+          "type": "message",
+          "position": {
+            "x": 900,
+            "y": 840
+          }
+        },
+        {
+          "id": "qAci1djkAIVJnjm_nXxzM",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b></b><b><b></b></b><b>[ 1 5 - 2 0 / 3 0 ]</b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "o_RwWu8C_67bPGVOntYlF",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true,
+            "enableAutoTransition": false
+          },
+          "type": "message",
+          "position": {
+            "x": 1760,
+            "y": 1260
+          }
+        },
+        {
+          "id": "o_A_m40-O5Sz920I9ZXUF",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>[ 1 0 - 1 5 / 3 0 ]</b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "keyboardNodeId": "OW9NkQwUVt0zIru9CF9fW",
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true,
+            "enableAutoTransition": false
+          },
+          "type": "message",
+          "position": {
+            "x": 1340,
+            "y": 1060
+          }
+        },
+        {
+          "id": "6JxSruxL7edcRDXMIWoV6",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_149",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "UM6A6U3VkMdhrW5m_HnLa_dup_1780690666885_vk0d55tgt",
+                "hideAfterClick": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_150",
+                    "btn_149"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 460,
+            "y": 740
+          }
+        },
+        {
+          "id": "Ka9VdbQfCSB7V_v5CCfV6",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_151",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "Vurp6LpuJshfozl84IETs_dup_1780690666885_gvgr3z3ho",
+                "hideAfterClick": false
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_153",
+                    "btn_151"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 900,
+            "y": 960
+          }
+        },
+        {
+          "id": "OW9NkQwUVt0zIru9CF9fW",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_155",
+                "text": "↕️ Ещё",
+                "action": "goto",
+                "target": "Jf8ws732Pwlh7cdprtrNm_dup_1780690666885_bg04f62qi"
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_154",
+                    "btn_155"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1340,
+            "y": 1180
+          }
+        },
+        {
+          "id": "o_RwWu8C_67bPGVOntYlF",
+          "data": {
+            "buttons": [
+              {
+                "id": "btn_157",
+                "text": "↕️ Ещё",
+                "action": "goto"
+              }
+            ],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "inline",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "dynamicButtons": {
+              "columns": 2,
+              "variable": "",
+              "arrayPath": "",
+              "styleMode": "none",
+              "textField": "",
+              "arrayField": "",
+              "styleField": "",
+              "textTemplate": "{name}",
+              "callbackField": "",
+              "styleTemplate": "",
+              "sourceVariable": "",
+              "callbackTemplate": "project_{id}"
+            },
+            "keyboardLayout": {
+              "rows": [
+                {
+                  "buttonIds": [
+                    "btn_156",
+                    "btn_157"
+                  ]
+                }
+              ],
+              "columns": 2,
+              "autoLayout": false
+            },
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "enableDynamicButtons": false,
+            "allowMultipleSelection": false
+          },
+          "type": "keyboard",
+          "position": {
+            "x": 1760,
+            "y": 1380
+          }
+        },
+        {
+          "id": "QT7u3W1l5O5Qb_TgpOfc6",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "formatMode": "html",
+            "showInMenu": true,
+            "messageText": "<b>[ 2 0 - 2 5 / 3 0 ]</b>",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 2120,
+            "y": 1500
+          }
+        }
+      ],
+      "createdAt": "2026-06-05T20:17:46.885Z",
+      "updatedAt": "2026-06-07T02:26:57.940Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    },
+    {
+      "id": "psClETj1XupZxX2rGd-14",
+      "name": "Лист 7",
+      "nodes": [
+        {
+          "id": "5uyc6a_uYmp_3eIT2dPsm",
+          "data": {
+            "buttons": [],
+            "command": "/convert",
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": false,
+            "description": "",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "TMMvitPQejGR-EN6GuEDc",
+            "enableStatistics": true
+          },
+          "type": "command_trigger",
+          "position": {
+            "x": -20,
+            "y": 240
+          }
+        },
+        {
+          "id": "-dN7z4JlJWCKMDYTljdQO",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "{response}Новое сообщение",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "resizeKeyboard": true,
+            "oneTimeKeyboard": false,
+            "variableFilters": {},
+            "enableStatistics": true
+          },
+          "type": "message",
+          "position": {
+            "x": 1060,
+            "y": 880
+          }
+        },
+        {
+          "id": "hmSrcZAC-xl35mFaDc5hm",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "showInMenu": true,
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "isPrivateOnly": false,
+            "httpRequestUrl": "https://api.shotstack.io/ingest/v1/sources",
+            "resizeKeyboard": true,
+            "httpRequestBody": "{\n    \"url\": \"https://yourdomain.com/video.mp4\",\n    \"outputs\": { \"renditions\": [{ \"format\": \"mp3\" }] }\n  }",
+            "oneTimeKeyboard": false,
+            "autoTransitionTo": "-dN7z4JlJWCKMDYTljdQO",
+            "enableStatistics": true,
+            "httpRequestMethod": "POST",
+            "httpRequestHeaders": "{\"x-api-key\":\"mtOLS0qaWWZmryR232EC1aQjt8dTQcXRCcLrXLJL\",\"content-type\":\"application/json\"}",
+            "httpRequestTimeout": 30,
+            "httpRequestAuthType": "none",
+            "enableAutoTransition": true,
+            "httpRequestIgnoreSsl": false,
+            "httpRequestBodyFormat": "form-urlencoded",
+            "httpRequestQueryParams": "",
+            "httpRequestPaginationMode": "interactive",
+            "httpRequestResponseFormat": "autodetect",
+            "httpRequestStatusVariable": "",
+            "httpRequestFollowRedirects": true,
+            "httpRequestPaginationLimit": 10,
+            "httpRequestEnablePagination": false,
+            "httpRequestIgnoreHttpErrors": false,
+            "httpRequestResponseJsonPath": "",
+            "httpRequestResponseVariable": "response",
+            "httpRequestResponseExtractTo": "",
+            "httpRequestPaginationMaxPages": 20,
+            "httpRequestPaginationOffsetVar": "",
+            "httpRequestPaginationItemsField": "items",
+            "httpRequestPaginationTotalField": "count"
+          },
+          "type": "http_request",
+          "position": {
+            "x": 540,
+            "y": 680
+          }
+        },
+        {
+          "id": "TMMvitPQejGR-EN6GuEDc",
+          "data": {
+            "buttons": [],
+            "markdown": false,
+            "adminOnly": false,
+            "inputType": "text",
+            "showInMenu": true,
+            "inputPrompt": "Введите ответ",
+            "messageText": "",
+            "keyboardType": "none",
+            "requiresAuth": false,
+            "inputRequired": true,
+            "inputVariable": "url",
+            "isPrivateOnly": false,
+            "appendVariable": false,
+            "resizeKeyboard": true,
+            "saveToDatabase": false,
+            "oneTimeKeyboard": false,
+            "enableStatistics": true,
+            "inputTargetNodeId": "hmSrcZAC-xl35mFaDc5hm"
+          },
+          "type": "input",
+          "position": {
+            "x": 180,
+            "y": 420
+          }
+        }
+      ],
+      "createdAt": "2026-06-06T17:51:15.252Z",
+      "updatedAt": "2026-06-07T02:10:44.339Z",
+      "viewState": {
+        "pan": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 100
+      }
+    }
+  ],
+  "version": 2,
+  "activeSheetId": "aD3dWijVphXbdSlmrNOa9"
+}
