@@ -22,4 +22,4 @@ RUN chown -R botuser:botuser /app
 USER botuser
 
 # Запуск бота
-CMD ["python", "bot.py"]
+CMD ["python", "jettpeckbot.py"]
